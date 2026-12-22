@@ -15,6 +15,7 @@ These docs describe the code on `david-branch` as of 22 December 2026 (based on 
 | [Recommendation engine](recommendation-engine.md) | The four strategies, formulas and constants |
 | [Front end](frontend.md) | Pages, hooks, state, map layers |
 | [Performance testing](performance-testing.md) | Benchmark tools and how to read their numbers |
+| [Features to bring into FlexViz](flexviz-feature-transfer.md) | Proposal: what the FlexViz Data Whiter could take from this project |
 
 New to the project? Read Getting started, Architecture, then the high-priority section of Open problems.
 
